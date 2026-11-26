@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "One star. He brings the cat a box every day and nothing for me, then pets me like we are friends. I ate his shoelace. Fair is fair."
+ENTRY = "One star. He brings the cat a box every single day. Nothing for me. Then he pets me like we're friends. I ate his shoelace. Fair is fair."
 
 
 def main():
